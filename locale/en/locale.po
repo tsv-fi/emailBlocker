@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-11T00:00:00+00:00\n"
+"PO-Revision-Date: 2026-03-11T00:00:00+00:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.emailBlocker.displayName"
+msgstr "Email Blocker"
+
+msgid "plugins.generic.emailBlocker.description"
+msgstr "Allows journal managers to block specific email types from being sent to users."
+
+msgid "plugins.generic.emailBlocker.settings.title"
+msgstr "Block Emails"
+
+msgid "plugins.generic.emailBlocker.settings.mailables"
+msgstr "Select emails to be blocked"
+
+msgid "plugins.generic.emailBlocker.settings.mailables.description"
+msgstr "Select the type of emails you want to block in your journal."
+
+msgid "plugins.generic.emailBlocker.settings.description"
+msgstr "Select which email notifications should be blocked from being sent. Checked items will not be delivered to recipients."
